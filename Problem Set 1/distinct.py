@@ -6,6 +6,7 @@
 # For each element, run a for loop to check if that element 
 # has been counted before. Python has a built-in 
 # function called set() that does this efficiently
+# No AI was used in this solution
 
 def distinct(arr=[]):
     # The set function returns a list of unique elements in the array
