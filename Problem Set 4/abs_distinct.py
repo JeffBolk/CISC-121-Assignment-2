@@ -9,7 +9,7 @@ def abs_distinct(arr=[]):
     for x in range(len(arr)):
         # Convert negative number to positive
         if(arr[x]<0):
-            arr[x]=arr[x]*-1
+            arr[x]=abs(arr[x])
     # This is the same solution as problem set 1
     return (len(set(arr)))
 
